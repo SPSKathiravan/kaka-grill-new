@@ -337,7 +337,7 @@ export default function MenuPage() {
         padding: "24px 5vw", textAlign: "center",
         fontFamily: "'Bebas Neue', cursive", fontSize: 13, letterSpacing: 2, color: "rgba(255,255,255,0.3)",
       }}>
-        © 2025 KAKA GRILL — ALL RIGHTS RESERVED 🔥 HALAL CERTIFIED
+        © 2025 KAKA GRILL — ALL RIGHTS RESERVED
       </div>
     </>
   );
