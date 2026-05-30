@@ -85,8 +85,8 @@ const T: Record<string, any> = {
 
 const MENU: Record<string, any[]> = {
   "Appetizers": [
-    { name: "Muqabbilat", img: "/Muqabbilat.webp", price: "10.00 SAR" },
-    { name: "Olive Mix Salad", img: "/Olive Mix Salad.webp", price: "15.00 SAR" },
+    { name: "Muqabbilat", img: "/Muqabbilat.webp", price: "15.00 SAR" },
+    { name: "Olive Mix Salad", img: "/Olive Mix Salad.webp", price: "10.00 SAR" },
     { name: "Hummus", img: "/Hummus.webp", price: "7.00 SAR" },
     { name: "Mutabbal", img: "/Mutabbal.webp", price: "7.00 SAR" },
     { name: "Tabbouleh", img: "/Tabbouleh.webp", price: "7.00 SAR" },
@@ -126,8 +126,8 @@ const MENU: Record<string, any[]> = {
   "Mixed Grill": [
     { name: "Mixed 18 Skewer", img: "/Mixed - 18 Skewer.webp", price: "132.00 SAR" },
     { name: "Mixed 11 Skewer", img: "/Mixed - 11 Skewer.webp", price: "80.00 SAR" },
-    { name: "Mixed Chicken Bone", img: "/Mixed - Chicken with Bone 8 Skewer.webp", price: "58.00 SAR" },
-    { name: "Mixed Chicken Boneless", img: "/Mixed - Chicken Boneless 8 Skewer.webp", price: "62.00 SAR" },
+    { name: "Mixed Chicken Bone", img: "/Mixed - Chicken with Bone 8 Skewer.webp", price: "62.00 SAR" },
+    { name: "Mixed Chicken Boneless", img: "/Mixed - Chicken Boneless 8 Skewer.webp", price: "58.00 SAR" },
   ],
   "Rice": [
     { name: "Beef Madhgout (Full / Half)", img: "/Beef Madhgout (Full _ Half).webp", price: "240 / 120 SAR" },
